@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "код лабы 11", "код лабы 11.vcxproj", "{C77D240E-8395-4417-BCDF-695626374EBA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C77D240E-8395-4417-BCDF-695626374EBA}.Debug|x64.ActiveCfg = Debug|x64
+		{C77D240E-8395-4417-BCDF-695626374EBA}.Debug|x64.Build.0 = Debug|x64
+		{C77D240E-8395-4417-BCDF-695626374EBA}.Debug|x86.ActiveCfg = Debug|Win32
+		{C77D240E-8395-4417-BCDF-695626374EBA}.Debug|x86.Build.0 = Debug|Win32
+		{C77D240E-8395-4417-BCDF-695626374EBA}.Release|x64.ActiveCfg = Release|x64
+		{C77D240E-8395-4417-BCDF-695626374EBA}.Release|x64.Build.0 = Release|x64
+		{C77D240E-8395-4417-BCDF-695626374EBA}.Release|x86.ActiveCfg = Release|Win32
+		{C77D240E-8395-4417-BCDF-695626374EBA}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C33B0B8F-39A0-4FB5-9245-20819EFBF6C8}
+	EndGlobalSection
+EndGlobal
